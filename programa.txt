@@ -1,0 +1,88 @@
+// Programa de prueba - Compilador en Español
+// Cubre: declaraciones, asignaciones, si-sino, mientras, hacer-mientras, para, cambiar
+
+entero x;
+entero y;
+entero resultado;
+decimal precio;
+cadena mensaje;
+
+x = 10;
+y = 3;
+precio = 9.99;
+mensaje = "Hola";
+
+imprimir("=== Variables inicializadas ===");
+imprimir(x);
+imprimir(y);
+imprimir(precio);
+
+// Operaciones matemáticas
+resultado = x + y * 2;
+imprimir("Resultado (x + y * 2):");
+imprimir(resultado);
+
+resultado = (x - y) * 2;
+imprimir("Resultado ((x - y) * 2):");
+imprimir(resultado);
+
+// Condicional si-sino
+imprimir("=== Condicional si-sino ===");
+si (x > y) {
+    imprimir("x es mayor que y");
+} sino {
+    imprimir("y es mayor o igual a x");
+}
+
+si (x == 10) {
+    imprimir("x vale exactamente 10");
+}
+
+// Ciclo mientras
+imprimir("=== Ciclo mientras ===");
+entero i;
+i = 0;
+mientras (i < 4) {
+    imprimir(i);
+    i = i + 1;
+}
+
+// Ciclo hacer-mientras
+imprimir("=== Ciclo hacer-mientras ===");
+entero cuenta;
+cuenta = 3;
+hacer {
+    imprimir("cuenta = " + cuenta);
+    cuenta = cuenta - 1;
+} mientras (cuenta > 0);
+
+// Ciclo para
+imprimir("=== Ciclo para ===");
+para (entero j = 1; j < 5; j = j + 1) {
+    imprimir("iteracion: " + j);
+}
+
+// Cambiar (switch-case)
+imprimir("=== Cambiar-caso ===");
+entero opcion;
+opcion = 2;
+cambiar (opcion) {
+    caso 1:
+        imprimir("seleccionaste uno");
+    caso 2:
+        imprimir("seleccionaste dos");
+    caso 3:
+        imprimir("seleccionaste tres");
+    defecto:
+        imprimir("opcion no reconocida");
+}
+
+// Cadenas con concatenacion
+imprimir("=== Cadenas ===");
+cadena saludo;
+saludo = "Mundo";
+imprimir(mensaje + " " + saludo + "!");
+
+// Lectura de teclado (demo - necesita stdin)
+// leer(x);
+// imprimir("Leiste: " + x);
